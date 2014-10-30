@@ -16,9 +16,5 @@ This is the wiki for the Cybercards software git repo.  You should use this wiki
 
 #Wiki Repo
 
-You can clone the wiki itself using the following:
-
-```
-$ git clone https://<YourUsername>@bitbucket.org/caanaan/cybercards.git/wiki
-```
+You can clone the wiki itself using the link to the right...
 
