@@ -20,5 +20,5 @@ TBD
 ### Cloning this git repo to your local machine
 Click the _Clone_ button to the left and follow the instructions.  It will look something like below:
 ```
-git clone git@bitbucket.org:<YourUsername>/cybercards.git
+git clone git@github.com:SouthportCybercards/CybercardsFRC.git
 ```
