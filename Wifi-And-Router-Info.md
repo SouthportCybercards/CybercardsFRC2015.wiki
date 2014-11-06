@@ -1,4 +1,4 @@
-To set the router to in school wifi mode:
+To set the router to 'in school wifi' mode:
 =========================================
 
 * Reset the router
