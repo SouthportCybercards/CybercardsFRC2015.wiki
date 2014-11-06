@@ -1,4 +1,6 @@
 To set the router to in school wifi mode:
+=========================================
+
 * Reset the router
 * Connect the router to the ethernet port of the computer
 * Use the FRC Bridge Configuration Utility
