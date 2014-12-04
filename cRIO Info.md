@@ -19,11 +19,11 @@ This page outlines instructions and information related to the National Instrume
       // ping to confirm connection (CMD)
   - Check for friendly green light on the left side of ethernet port (cRIO side)
 * Flash the firmware of the cRIO 
-    >start button
-    >all programs 
-    >National Instruments 
-    >Labview 2013
-    >FRC CRIO Imaging Tool 2014 
+    - start button
+    - all programs 
+    - National Instruments 
+    - Labview 2013
+    - FRC CRIO Imaging Tool 2014 
 * In program use Windriver C++ tool 
       - press apply in developer environment 
 
