@@ -18,6 +18,8 @@ This wiki page contains information related to building and downloading software
 
 [WPILib C++ Wiki](http://wpilib.screenstepslive.com/s/4485/m/13810)
 
+[Chief Delphi C++ Forums](http://www.chiefdelphi.com/forums/forumdisplay.php?f=183)
+
 ## Instructions
 
 ### Building a project 
