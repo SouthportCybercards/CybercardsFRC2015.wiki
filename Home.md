@@ -18,6 +18,8 @@ This is the wiki for the Cybercards software git repo.  You should use this wiki
 
 [Wifi and Router Info](Wifi and Router Info)
 
+[Setting up the dev environment](Setting up the dev environment)
+
 #Wiki Repo
 
 You can clone the wiki itself using the link to the right...
