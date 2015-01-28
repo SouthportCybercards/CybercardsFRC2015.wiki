@@ -16,6 +16,8 @@ This wiki page contains information related to building and downloading software
 
 [Getting Started with C++](http://wpilib.screenstepslive.com/s/3120/m/7913)
 
+[WPILib C++ Wiki](http://wpilib.screenstepslive.com/s/4485/m/13810)
+
 ## Instructions
 
 ### Building a project 
