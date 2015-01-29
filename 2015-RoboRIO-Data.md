@@ -6,6 +6,24 @@ http://www.team358.org/files/programming/ControlSystem2015-2019/
 
 [KH Engineering RoboRio FAQ][KH Engineering RoboRio FAQ]
 
+http://khengineering.github.io/RoboRio/faq/roborio/
+
+https://decibel.ni.com/content/docs/DOC-34731
+
+# Setting up the Development Environment
+* Install CD that came with FRC robotics kit. Insert in drive and install all packages.
+* Be sure to follow product activation instructions
+* Install eclipse following directions:
+ * http://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java
+ * Skip the steps pertaining to java environment
+ * Be sure to install plugins at the bottom of the instructions:
+  * Option 1: Online Install is the recommended method
+  * Exclude the "Robot Java Development portion
+ * Install the NI update by following the link at bottom of page. Quoted below:
+  * "Installing the FRC 2015 Update Suite (All Languages)"
+  * It will direct to site below to download update suite:
+  * http://www.ni.com/download/first-robotics-software-2015/5112/en/
+
 # Flashing a new firmware image:
 
 #Building and Deploying Software
@@ -17,6 +35,6 @@ http://www.team358.org/files/programming/ControlSystem2015-2019/
 # IP Address:
 > More detail can be found here: [KH Engineering RoboRio FAQ]
 * Via USB: 172.22.11.2
-
+# Setting up RioLog output to screen for debug
 
 [KH Engineering RoboRio FAQ]:http://khengineering.github.io/RoboRio/faq/roborio/
