@@ -10,6 +10,7 @@ http://www.team358.org/files/programming/ControlSystem2015-2019/
 
 #Building and Deploying Software
 * Right click the build.xml file in the project
+ * Click "Run As"
  * Select the "Ant Build" option
  * This will build the software, attempt to connect to the RoboRio and deploy the software.
 
