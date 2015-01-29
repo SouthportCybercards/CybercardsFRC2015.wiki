@@ -26,6 +26,8 @@ https://decibel.ni.com/content/docs/DOC-34731
 
 # Flashing a new firmware image:
 
+# Setting up RioLog output to screen for debug:
+
 #Building and Deploying Software
 * Right click the build.xml file in the project
  * Click "Run As"
@@ -35,6 +37,5 @@ https://decibel.ni.com/content/docs/DOC-34731
 # IP Address:
 > More detail can be found here: [KH Engineering RoboRio FAQ]
 * Via USB: 172.22.11.2
-# Setting up RioLog output to screen for debug:
 
 [KH Engineering RoboRio FAQ]:http://khengineering.github.io/RoboRio/faq/roborio/
