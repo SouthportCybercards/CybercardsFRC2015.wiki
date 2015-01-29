@@ -8,6 +8,11 @@ http://www.team358.org/files/programming/ControlSystem2015-2019/
 
 # Flashing a new firmware image:
 
+#Building and Deploying Software
+* Right click the build.xml file in the project
+ * Select the "Ant Build" option
+ * This will build the software, attempt to connect to the RoboRio and deploy the software.
+
 # IP Address:
 > More detail can be found here: [KH Engineering RoboRio FAQ]
 * Via USB: 172.22.11.2
