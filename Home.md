@@ -4,6 +4,8 @@ This is the wiki for the Cybercards software git repo.  You should use this wiki
 
 ## Quick Links
 
+[C++ Info](CPlusPlusInfo)
+
 [Building the software](Compilation Instructions)
 
 [cRIO Instructions](cRIO Info)
