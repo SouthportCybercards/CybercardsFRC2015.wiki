@@ -30,11 +30,6 @@ This is the wiki for the Cybercards software git repo.  You should use this wiki
 
 [Joystick Controls Scheme](Joystick Controls)
 
-------
-[cRIO Instructions](cRIO Info)
-
-[Wifi and Router Info](Wifi and Router Info)
-
 
 #Wiki Repo
 
