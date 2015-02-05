@@ -24,6 +24,8 @@ This is the wiki for the Cybercards software git repo.  You should use this wiki
 
 [Inputs for the RoboRIO](RoboRIO Pin Inputs)
 
+[Joystick Controls Scheme](Joystick Controls)
+
 #Wiki Repo
 
 You can clone the wiki itself using the link to the right...
