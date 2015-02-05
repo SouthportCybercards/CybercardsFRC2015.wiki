@@ -22,6 +22,8 @@ This is the wiki for the Cybercards software git repo.  You should use this wiki
 
 [Setting up the dev environment](Dev Environment)
 
+[Inputs for the RoboRIO](RoboRIO Pin Inputs)
+
 #Wiki Repo
 
 You can clone the wiki itself using the link to the right...
