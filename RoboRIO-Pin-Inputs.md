@@ -1,5 +1,7 @@
 **Documentation of PWMs**  
 
+Ports on the RoboRIO are connected to:
+
 0-Outer Lift-Left-Lift Motor
 
 1-Outer Lift-Right-Lift Motor
@@ -21,6 +23,8 @@
 9-Drive Base-Front Left
 
 **Documentation of DIO**
+
+Ports on the RoboRIO are connected to:
 
 0-Inner Lift-Zero Sensor
 
