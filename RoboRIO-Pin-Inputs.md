@@ -1,4 +1,5 @@
-# Documentation of PWMs
+****# Documentation of PWMs
+
 0- Outer Lift-Left-Lift Motor
 
 1- Outer Lift-Right-Lift Motor
@@ -19,7 +20,8 @@
 
 9- Drive Base-Front Left
 
-# Documentation of DIO
+****# Documentation of DIO
+
 0-Inner Lift-Zero Sensor
 
 1-Outer Lift-Left-Lift Zero Sensor
