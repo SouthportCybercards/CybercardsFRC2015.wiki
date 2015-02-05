@@ -1,1 +1,0 @@
-The description for the controls on the joysticks for the operator can be found at: [Operator control](https://docs.google.com/a/student.perryschools.org/document/d/1DUr7coqZ3Cxoz74sf4ffuFRwW0xTW4r_uMby7cMRAmU/edit)

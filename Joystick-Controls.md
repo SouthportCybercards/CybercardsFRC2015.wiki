@@ -1,0 +1,1 @@
+The description for the controls on the joysticks for the operator can be found at: [Controls](https://docs.google.com/document/d/1DUr7coqZ3Cxoz74sf4ffuFRwW0xTW4r_uMby7cMRAmU/edit?usp=sharing)
