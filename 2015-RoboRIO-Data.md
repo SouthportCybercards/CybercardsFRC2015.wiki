@@ -38,4 +38,14 @@ https://decibel.ni.com/content/docs/DOC-34731
 > More detail can be found here: [KH Engineering RoboRio FAQ]
 * Via USB: 172.22.11.2
 
+# Troubleshooting:
+* If the roboRIO does not have communications CHECK THE IPv4 settings
+ * Go to "Control Panel"
+ * Go to "Network and Internet"
+ * Go to "Network Connections"
+ * Right click "Local Area Connection"
+ * Select "Internet Protocol Version 4 (TCP/IPv4)
+ * Select "Properties"
+ * Ensure they are set to "Obtain an IP address automatically" and "Obtain DNS server address automatically"
+
 [KH Engineering RoboRio FAQ]:http://khengineering.github.io/RoboRio/faq/roborio/
