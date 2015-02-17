@@ -44,7 +44,7 @@ https://decibel.ni.com/content/docs/DOC-34731
  * Go to "Network and Internet"
  * Go to "Network Connections"
  * Right click "Local Area Connection"
- * Select "Internet Protocol Version 4 (TCP/IPv4)
+ * Select "Internet Protocol Version 4 (TCP/IPv4)"
  * Select "Properties"
  * Ensure they are set to "Obtain an IP address automatically" and "Obtain DNS server address automatically"
 
