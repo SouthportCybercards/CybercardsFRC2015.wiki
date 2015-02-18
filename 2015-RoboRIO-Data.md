@@ -25,6 +25,7 @@ https://decibel.ni.com/content/docs/DOC-34731
   * http://www.ni.com/download/first-robotics-software-2015/5112/en/
 
 # Flashing a new firmware image:
+* Imaging tool is under "C:\Program Files (x86)\National Instruments\LabVIEW 2014\project\roboRIO Tool\roboRIO_ImagingTool"
 
 # Setting up RioLog output to screen for debug:
 
