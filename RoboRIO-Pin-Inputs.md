@@ -1,37 +1,3 @@
-**Documentation of PWMs**  
 
-Ports on the RoboRIO are connected to:
-
-0-Outer Lift-Left-Lift Motor
-
-1-Outer Lift-Right-Lift Motor
-
-2-Outer Lift-Left-Elbow Motor
-
-3-Outer Lift-Right-Elbow Motor
-
-4-Inner Lift-Left-Lift Motor
-
-5-Inner Lift-Right-Lift Motor
-
-6-Drive Base-Back Right
-
-7-Drive Base-Back Left
-
-8-Drive Base-Front Right
-
-9-Drive Base-Front Left
-
-**Documentation of DIO**
-
-Ports on the RoboRIO are connected to:
-
-0-Inner Lift-Zero Sensor
-
-1-Outer Lift-Left-Lift Zero Sensor
-
-2-Outer Lift-Left-Elbow Zero Sensor
-
-3-Outer Lift-Right-Lift Zero Sensor
-
-4-Outer Lift-Right-Elbow Zero Sensor
+##2015
+<table><tr><th>PWM</th><th>_italics = unused_</th><th>DIO</th><th></th></tr><tr><td>0</td><td>_outer lift left_</td><td>0</td><td>inner lift limit switch</td></tr><tr><td>1</td><td>_outer lift right_</td><td>1</td><td>_outer lift left_</td></tr><tr><td>2</td><td>_outer lift elbow left_</td><td>2</td><td>_outer lift left elbow_</td></tr><tr><td>3</td><td>_outer lift elbow right_</td><td>3</td><td>_outer lift right_</td></tr><tr><td>4</td><td>inner lift left</td><td>4</td><td>_outer lift right elbow_</td></tr><tr><td>5</td><td>inner lift right</td><td>5</td><td></td></tr><tr><td>6</td><td>drive base back right</td><td>6</td><td></td></tr><tr><td>7</td><td>drive base back left</td><td>7</td><td></td></tr><tr><td>8</td><td>drive base front right</td><td>8</td><td>AutoSelect</td></tr><tr><td>9</td><td>drive base front left</td><td>9</td><td>AutoIO</td></tr></table>
