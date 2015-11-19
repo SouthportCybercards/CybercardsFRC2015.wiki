@@ -1,6 +1,7 @@
 
 #New Dev Environment Setup Instructions
-Follow the instructions [Here,](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java) then [Here.](https://wpilib.screenstepslive.com/s/4485/m/13810/l/144150-installing-the-frc-2015-update-suite-all-languages) If you have trouble finding eclipse **Luna**, go [Here:](http://www.eclipse.org/downloads/packages/release/luna/sr2) and choose Eclipse IDE for C/C++.
+Follow the instructions [Here,](https://wpilib.screenstepslive.com/s/4485/m/13810/l/145002-installing-eclipse-c-java) then [Here.](https://wpilib.screenstepslive.com/s/4485/m/13810/l/144150-installing-the-frc-2015-update-suite-all-languages) If you have trouble finding eclipse **Luna**, go [Here:](http://www.eclipse.org/downloads/packages/release/luna/sr2) and choose Eclipse IDE for C/C++.  
+**Eclipse Mars WILL NOT work.**
 
 
 
