@@ -8,7 +8,7 @@ Follow the instructions [Here,](https://wpilib.screenstepslive.com/s/4485/m/1381
 ```
 git@github.com:SouthportCybercards/CybercardsFRC.git
 ```
-**You cannot upload code to a robot from a Chromebook. _Chromebooks can not replace a driver station or dev laptop_**
+**You cannot upload code to a robot from a Chromebook. _Chromebooks can not replace a driver station or dev laptop._**
 # (OLD) How to set up the development environment
 * Follow ALL the instructions here: https://decibel.ni.com/content/docs/DOC-34731
 * Be very careful to follow ALL the instructions.  Evidentally, if you follow all these instructions it will work, but there are many steps that if missed will cause it not to work.
