@@ -25,3 +25,7 @@ Click the _Clone_ button to the left and follow the instructions.  It will look 
 ```
 git clone git@github.com:SouthportCybercards/CybercardsFRC.git
 ```
+Also, if you get lost trying to do git add/commit/push, there is a gui version too. Just do 
+```
+git gui
+```
